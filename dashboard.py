@@ -130,7 +130,7 @@ if not weather_detail.empty:
         aggfunc="mean",
     )
     st.markdown("Average Units Sold by Product and Weather")
-    st.dataframe(weather_matrix.style.background_gradient(cmap="Blues"), use_container_width=True)
+    st.dataframe(weather_matrix, use_container_width=True)
 
 if not weather_summary.empty:
     weather_top = top_n(weather_summary, "max_vs_min_pct", 12)
